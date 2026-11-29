@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shubham271005/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/Shubham271005/DSA/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/Shubham271005/DSA/tree/master/0493-reverse-pairs) |
+| [0494-target-sum](https://github.com/Shubham271005/DSA/tree/master/0494-target-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Shubham271005/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Shubham271005/DSA/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Shubham271005/DSA/tree/master/0875-koko-eating-bananas) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shubham271005/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Shubham271005/DSA/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/Shubham271005/DSA/tree/master/0410-split-array-largest-sum) |
+| [0494-target-sum](https://github.com/Shubham271005/DSA/tree/master/0494-target-sum) |
 ## Simulation
 |  |
 | ------- |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Shubham271005/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Shubham271005/DSA/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/Shubham271005/DSA/tree/master/0216-combination-sum-iii) |
+| [0494-target-sum](https://github.com/Shubham271005/DSA/tree/master/0494-target-sum) |
 ## Algorithm X
 |  |
 | ------- |
@@ -238,4 +241,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Shubham271005/DSA/tree/master/0037-sudoku-solver) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Shubham271005/DSA/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Shubham271005/DSA/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
