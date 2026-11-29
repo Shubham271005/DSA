@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/Shubham271005/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Shubham271005/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shubham271005/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0131-palindrome-partitioning](https://github.com/Shubham271005/DSA/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/Shubham271005/DSA/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/Shubham271005/DSA/tree/master/0410-split-array-largest-sum) |
 | [0494-target-sum](https://github.com/Shubham271005/DSA/tree/master/0494-target-sum) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Shubham271005/DSA/tree/master/0049-group-anagrams) |
+| [0131-palindrome-partitioning](https://github.com/Shubham271005/DSA/tree/master/0131-palindrome-partitioning) |
 ## Union-Find
 |  |
 | ------- |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Shubham271005/DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Shubham271005/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Shubham271005/DSA/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/Shubham271005/DSA/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Shubham271005/DSA/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/Shubham271005/DSA/tree/master/0494-target-sum) |
 ## Algorithm X
