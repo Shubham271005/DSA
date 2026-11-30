@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Shubham271005/DSA/tree/master/0048-rotate-image) |
+| [0060-permutation-sequence](https://github.com/Shubham271005/DSA/tree/master/0060-permutation-sequence) |
 | [0069-sqrtx](https://github.com/Shubham271005/DSA/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Shubham271005/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Shubham271005/DSA/tree/master/0268-missing-number) |
@@ -252,4 +253,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/Shubham271005/DSA/tree/master/0494-target-sum) |
+## Recursion
+|  |
+| ------- |
+| [0060-permutation-sequence](https://github.com/Shubham271005/DSA/tree/master/0060-permutation-sequence) |
 <!---LeetCode Topics End-->
