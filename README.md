@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Shubham271005/DSA/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/Shubham271005/DSA/tree/master/0189-rotate-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shubham271005/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Shubham271005/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Shubham271005/DSA/tree/master/0049-group-anagrams) |
 | [0131-palindrome-partitioning](https://github.com/Shubham271005/DSA/tree/master/0131-palindrome-partitioning) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Shubham271005/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Union-Find
 |  |
 | ------- |
